@@ -1,0 +1,10 @@
+Nome:Alice Maravilha;Data de Nascimento:9/9/2006;Ano Frequentado:10;Turma:D;Numero de Estudante:2147483647;Saldo:70.000000;
+Nome:Artur dos Santos de Andrade;Data de Nascimento:10/5/2007;Ano Frequentado:10;Turma:F;Numero de Estudante:233444551;Saldo:30.000000;
+Nome:Bernardo dos Santos de Andrade;Data de Nascimento:10/5/2007;Ano Frequentado:10;Turma:A;Numero de Estudante:345675442;Saldo:16.000000;
+Nome:Carolina Pereira;Data de Nascimento:10/5/2007;Ano Frequentado:10;Turma:B;Numero de Estudante:29857233;Saldo:102.000000;
+Nome:Diogo Silva;Data de Nascimento:10/5/2007;Ano Frequentado:10;Turma:D;Numero de Estudante:1223485434;Saldo:14.500000;
+Nome:Eduardo Chourico;Data de Nascimento:10/5/2007;Ano Frequentado:10;Turma:C;Numero de Estudante:394958455;Saldo:12.000000;
+Nome:Guilherme Bolas;Data de Nascimento:5/6/2007;Ano Frequentado:9;Turma:A;Numero de Estudante:2147483647;Saldo:120.000000;
+Nome:Mariza Bolas;Data de Nascimento:25/9/2008;Ano Frequentado:8;Turma:D;Numero de Estudante:2147483647;Saldo:30.000000;
+Nome:Matilde Carvalho;Data de Nascimento:15/5/2008;Ano Frequentado:8;Turma:A;Numero de Estudante:234985682;Saldo:10.000000;
+Nome:Paulo Andrade;Data de Nascimento:23/12/2006;Ano Frequentado:10;Turma:B;Numero de Estudante:534565345;Saldo:60.000000;
